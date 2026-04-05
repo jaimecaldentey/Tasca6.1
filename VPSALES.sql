@@ -1,0 +1,1 @@
+SELECT ExtractValue(contingut_xml, '//employee[jobTitle="VP Sales"]/email') FROM dades_xml WHERE id = 2;

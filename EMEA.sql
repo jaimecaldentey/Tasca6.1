@@ -1,0 +1,1 @@
+SELECT ExtractValue(contingut_xml, 'count(//employee[territory="EMEA"])') FROM dades_xml WHERE id = 2;

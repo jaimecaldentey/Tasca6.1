@@ -1,0 +1,1 @@
+collection("CLASSICMODELS_BD")//employee[lastName = "Patterson"]/employeeNumber/text()

@@ -1,0 +1,1 @@
+SELECT ExtractValue(contingut_xml, '//employee[employeeNumber="1166"]/city') FROM dades_xml WHERE id = 2;

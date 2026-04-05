@@ -1,0 +1,1 @@
+count(collection("CLASSICMODELS_BD")//customer[number(creditLimit) > 1600])

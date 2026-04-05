@@ -1,0 +1,1 @@
+SELECT * FROM employees WHERE extension LIKE '%23%';

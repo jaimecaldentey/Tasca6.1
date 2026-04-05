@@ -1,0 +1,1 @@
+SELECT phone AS Telefon FROM offices;
